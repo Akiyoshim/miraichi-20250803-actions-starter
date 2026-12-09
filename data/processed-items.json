@@ -1,6 +1,81 @@
 {
   "items": [
     {
+      "url": "https://note.com/kawaidesign/n/n67109dd2e6a1",
+      "title": "【最新】OpenAIの「dots」がメールアドレスを持てるようになったので試してみた。",
+      "processedAt": "2026-12-09T06:38:44.916Z"
+    },
+    {
+      "url": "https://note.com/kawaidesign/n/nebffb1837126",
+      "title": "【最新】Nano Banana 3で何が変わった？ 無料のGeminiで「ここだけ直して」を試す方法",
+      "processedAt": "2026-12-09T06:38:44.916Z"
+    },
+    {
+      "url": "https://note.com/takapon/n/neaf6fb908e52",
+      "title": "儲かる病院がやっていること",
+      "processedAt": "2026-12-09T06:38:44.916Z"
+    },
+    {
+      "url": "https://note.com/takapon/n/n8724b97d6005",
+      "title": "公演成功のために実践する　私のインフル・コロナ予防術",
+      "processedAt": "2026-12-09T06:38:44.916Z"
+    },
+    {
+      "url": "https://note.com/soh_ainsight/n/nc30ed67dbd27",
+      "title": "【保存版】Xコピーライティングの教科書｜読まれる一行・伝わる構成・動かすCTAまで",
+      "processedAt": "2026-12-09T06:38:44.916Z"
+    },
+    {
+      "url": "https://note.com/kawaidesign/n/n2ee2fd80a8ff",
+      "title": "【完全解説・全文無料】画像生成AIを仕事で使いこなす教科書〜仕組み・ツール選び・プロンプトから、画像編集・商用利用・自動化まで〜",
+      "processedAt": "2026-12-09T06:38:44.916Z"
+    },
+    {
+      "url": "https://note.com/kawaidesign/n/n03f44426e83b",
+      "title": "【AI導入】中小企業の生成AI研修、何から始める？〜最初に試す仕事を選ぶ3つの質問〜",
+      "processedAt": "2026-12-09T06:38:44.916Z"
+    },
+    {
+      "url": "https://note.com/kawaidesign/n/n63ec318c6f1c",
+      "title": "【保存版】ゼロから始めるChatGPT入門〜Codexとdotsまでやさしく完全解説〜",
+      "processedAt": "2026-12-09T06:38:44.916Z"
+    },
+    {
+      "url": "https://note.com/kawaidesign/n/n0825b1fa85ba",
+      "title": "【読者は川合のnoteをどう使っている？】サムネ制作からAIへの指示まで、5人の実例をご紹介！",
+      "processedAt": "2026-12-09T06:38:44.916Z"
+    },
+    {
+      "url": "https://note.com/majin_108/n/ne9d7e1bb43a1",
+      "title": "【マジクラ】 Googleドライブで別の会社の全員に一括共有する裏ワザ 【GASアプリ付き】",
+      "processedAt": "2026-12-09T06:38:44.916Z"
+    },
+    {
+      "url": "https://note.com/tasty_dunlin998/n/ne6406bd512f6",
+      "title": "「明日の部長報告、まとめて」だけで、AIはどこまで進めていいか",
+      "processedAt": "2026-12-09T06:38:44.916Z"
+    },
+    {
+      "url": "https://hkob.hatenablog.com/entry/2026/12/09/050000",
+      "title": " Notion API 2026-12-01 ① Data Source Query のプロパティ取得対応(前半) : hkob の雑記録 (701)",
+      "processedAt": "2026-12-09T06:38:44.916Z"
+    },
+    {
+      "url": "https://note.com/devuelveme/n/nb9be088fc272",
+      "title": "#10 テンポとは「速さ」ではない",
+      "processedAt": "2026-12-09T06:38:44.916Z"
+    },
+    {
+      "url": "https://note.com/devuelveme/n/n1e7ad1af2256",
+      "title": "「戦術構造学 研究室」",
+      "processedAt": "2026-12-09T06:38:44.916Z"
+    },
+    {
+      "url": "https://note.com/takapon/n/n55ed11dc22f4",
+      "title": "ビットコイン5万ドル割れ　仮想通貨の暗号に不安の声",
+      "processedAt": "2026-12-09T06:38:44.916Z"
+    },
+    {
       "url": "https://note.com/takapon/n/n7a21d8aae528",
       "title": "《881》堀江貴文のブログでは言えない話【投資の神様バフェットに学ぶべきは、銘柄選びではない】",
       "processedAt": "2026-12-07T03:18:15.768Z"
@@ -2424,81 +2499,6 @@
       "url": "https://note.com/imp0820/n/nf7545ad1a183",
       "title": "Grok Botの使い方。Hermes Agentとの違いとは？",
       "processedAt": "2026-10-30T01:52:40.057Z"
-    },
-    {
-      "url": "https://note.com/tasty_dunlin998/n/nf250edbdd3ab",
-      "title": "古いAI指示がコードを壊す──規則・目標・現状を分ける",
-      "processedAt": "2026-10-29T01:48:26.574Z"
-    },
-    {
-      "url": "https://note.com/takapon/n/n7d348c2ce43d",
-      "title": "サイバー攻撃が跋扈する時代に、経営者ができること",
-      "processedAt": "2026-10-29T01:48:26.574Z"
-    },
-    {
-      "url": "https://note.com/masa_wunder/n/naaaa4e48be11",
-      "title": "AI秘書の王道4選を実際に使って比べた結果！ 僕は Grok Bot、無料で日常の自動化なら Muse",
-      "processedAt": "2026-10-29T01:48:26.574Z"
-    },
-    {
-      "url": "https://note.com/kawaidesign/n/n7d564c4abf63",
-      "title": "【無料】1時間の会議を、Macの中だけで議事録に〜Gemma 4なら音声を外に出さずに全文文字起こしまで〜",
-      "processedAt": "2026-10-29T01:48:26.574Z"
-    },
-    {
-      "url": "https://hkob.hatenablog.com/entry/2026/10/29/050000",
-      "title": " NotionRubyMapping の API Reference 同期説明の個別化 第3・4回: EmailProperty, UrlProperty : hkob の雑記録 (660)",
-      "processedAt": "2026-10-29T01:48:26.574Z"
-    },
-    {
-      "url": "https://note.com/keivivo/n/nd62bd46cc251",
-      "title": "「環境がないなら、自分で切り拓けばいい」のか。ラオスでサッカークラブを運営する渡邉卓矢さんと考える、女子サッカーの課題",
-      "processedAt": "2026-10-29T01:48:26.574Z"
-    },
-    {
-      "url": "https://note.com/devuelveme/n/nbb0bdef97f8d",
-      "title": "「戦術構造学 研究室」",
-      "processedAt": "2026-10-29T01:48:26.574Z"
-    },
-    {
-      "url": "https://note.com/devuelveme/n/ndd492c42d9a6",
-      "title": "#106 選択が先に来ない理由",
-      "processedAt": "2026-10-29T01:48:26.574Z"
-    },
-    {
-      "url": "https://note.com/keivivo/n/n576f2c81a360",
-      "title": "「子どものサッカーの練習、ボールに触る時間が少ないと感じる。説明と待ち時間が長すぎるのでは？」という相談。",
-      "processedAt": "2026-10-29T01:48:26.574Z"
-    },
-    {
-      "url": "https://note.com/cozy_auklet6005/n/nc54941d165fd",
-      "title": "レシート家計簿をManusで再現。58品ぜんぶ入った",
-      "processedAt": "2026-10-29T01:48:26.574Z"
-    },
-    {
-      "url": "https://note.com/keivivo/n/nab44ee86987c",
-      "title": "【インタビュー女子サッカー編】失点のあと、その子はなぜ笑ったのか——女子サッカーの現場で、子どもが言えずにいること",
-      "processedAt": "2026-10-29T01:48:26.574Z"
-    },
-    {
-      "url": "https://note.com/on_consul/n/n4fbbc2697fcd",
-      "title": "🎙️AIボイスレコーダーのススメ。「第2の波」到来!? - Gensparkなど各社が打ち出す「第二の脳」化と、スマホ録音で十分な私が専用機を使う理由",
-      "processedAt": "2026-10-29T01:48:26.574Z"
-    },
-    {
-      "url": "https://note.com/suh_sunaneko/n/ne05f1458a765",
-      "title": "PMBOK第８版勉強会シリーズ 第6回",
-      "processedAt": "2026-10-29T01:48:26.574Z"
-    },
-    {
-      "url": "https://kensuu.com/n/nb0288137e40b",
-      "title": "自分のサイコロに偏りがあると結果も偏っていくよね、という話",
-      "processedAt": "2026-10-29T01:48:26.574Z"
-    },
-    {
-      "url": "https://note.com/takapon/n/n5f86b964542c",
-      "title": "観るだけではない、ミュージカルの楽しませ方",
-      "processedAt": "2026-10-28T01:10:37.892Z"
     }
   ]
 }
