@@ -1,6 +1,66 @@
 {
   "items": [
     {
+      "url": "https://note.com/kawaidesign/n/naa5a754f0bff",
+      "title": "【🔰初心者向け】AIの正しい使い方〜ChatGPT・Claudeの公式ガイドと、私の実例で考える3つの確認〜",
+      "processedAt": "2026-12-18T01:57:16.541Z"
+    },
+    {
+      "url": "https://note.com/takapon/n/nac57743e1a4b",
+      "title": "異例の死刑判決と、死刑よりつらい刑",
+      "processedAt": "2026-12-18T01:57:16.541Z"
+    },
+    {
+      "url": "https://note.com/masa_wunder/n/nc259d51f9133",
+      "title": "Google「Gemini Live Duplex 1」が登場したので試してみた！最近話題のリアルタイムの競争が熱い！",
+      "processedAt": "2026-12-18T01:57:16.541Z"
+    },
+    {
+      "url": "https://note.com/masa_wunder/n/n067df3ff4508",
+      "title": "【認知負荷対策の基本】情報を分割して整理する、HTMLや画像・動画、必要に応じたインプットフォーマットを極めるべき話",
+      "processedAt": "2026-12-18T01:57:16.541Z"
+    },
+    {
+      "url": "https://note.com/kawaidesign/n/n55d3ac635e7c",
+      "title": "【実例公開】AI画像を修正するたびに劣化する？プロのデザイナーが実践する「分けて作る」画像生成術",
+      "processedAt": "2026-12-18T01:57:16.541Z"
+    },
+    {
+      "url": "https://note.com/kawaidesign/n/n8c10df8b2a37",
+      "title": "【最新】Meta「Muse Video 2」で何が変わった？〜30秒の音つき動画とImage 2を解説〜",
+      "processedAt": "2026-12-18T01:57:16.541Z"
+    },
+    {
+      "url": "https://note.com/akira_papa_ai/n/n44baa5f5f291",
+      "title": "Skydiveって何ができる？ Macに「この表、もうちょっと広げて」と頼んでみよう",
+      "processedAt": "2026-12-18T01:57:16.541Z"
+    },
+    {
+      "url": "https://hkob.hatenablog.com/entry/2026/12/18/050000",
+      "title": " Notion Agents の Routines の解説と作成 : hkob の雑記録 (710)",
+      "processedAt": "2026-12-18T01:57:16.541Z"
+    },
+    {
+      "url": "https://note.com/devuelveme/n/n4304cbdd1a37",
+      "title": "「戦術構造学 研究室」",
+      "processedAt": "2026-12-18T01:57:16.541Z"
+    },
+    {
+      "url": "https://note.com/kawaidesign/n/n344dec14cbb0",
+      "title": "【保存版】Claude Code・Codexの機能逆引き辞典〜「昨日の続きをやりたい」から探す方法〜",
+      "processedAt": "2026-12-18T01:57:16.541Z"
+    },
+    {
+      "url": "https://note.com/keivivo/n/nde9fb6e6a584",
+      "title": "【前編】「弟はプロになり、私は挫折した」——その悔しさが、デソーニョ・瀬戸一博さんを指導者にした",
+      "processedAt": "2026-12-18T01:57:16.541Z"
+    },
+    {
+      "url": "https://note.com/devuelveme/n/ncf93f883687e",
+      "title": "#16 分かったつもりを越えて、新しい言葉を受け取る",
+      "processedAt": "2026-12-18T01:57:16.541Z"
+    },
+    {
       "url": "https://note.com/masa_wunder/n/n5286d7244376",
       "title": "Google「Colab CLI」を使ってみた！AI Proに毎月付く枠で、GPUリソースを借りられるのは便利すぎた",
       "processedAt": "2026-12-17T02:23:14.664Z"
@@ -2439,66 +2499,6 @@
       "url": "https://note.com/tasty_dunlin998/n/n9fd07d7e52c3",
       "title": "AIで作った一枚を、暮らしのどこに置こうか",
       "processedAt": "2026-11-05T02:14:35.629Z"
-    },
-    {
-      "url": "https://note.com/on_consul/n/nf64480eb869d",
-      "title": "【1か月レビュー】AIイヤホン「viaim OpenNote」：歩きながら喋るだけで「第二の脳」が育つ使い方",
-      "processedAt": "2026-11-05T02:14:35.629Z"
-    },
-    {
-      "url": "https://hkob.hatenablog.com/entry/2026/11/05/050000",
-      "title": " NotionRubyMapping の API Reference 同期説明の個別化 第8回: DateProperty : hkob の雑記録 (667)",
-      "processedAt": "2026-11-05T02:14:35.629Z"
-    },
-    {
-      "url": "https://note.com/devuelveme/n/na704fb945039",
-      "title": "「戦術構造学 研究室」",
-      "processedAt": "2026-11-05T02:14:35.629Z"
-    },
-    {
-      "url": "https://note.com/majin_108/n/n464fb6cabfe4",
-      "title": "会社のGeminiとChrome拡張で「自分専用エージェント」を作ってみた話──Gemini Sparkの再現実験と、配布を見送った全記録 【Majin Agent v2】",
-      "processedAt": "2026-11-05T02:14:35.629Z"
-    },
-    {
-      "url": "https://note.com/akira_papa_ai/n/neaaaaafe8675",
-      "title": "【Jev完全チートシート】AIに文章を書かせないという選択。TypeSafe AI「Jev」で実装する「AI時代のif文」を開発現場でも使えるようにまるっと解説",
-      "processedAt": "2026-11-05T02:14:35.629Z"
-    },
-    {
-      "url": "https://note.com/shotovim/n/nf82801d8184a",
-      "title": "AIとの会話をナレッジに変える、4つのHooksの選び方",
-      "processedAt": "2026-11-05T02:14:35.629Z"
-    },
-    {
-      "url": "https://note.com/takapon/n/n1a2b6d16eefb",
-      "title": "3Dプリンタを購入した、いまだからこその理由",
-      "processedAt": "2026-11-04T02:10:01.335Z"
-    },
-    {
-      "url": "https://note.com/masa_wunder/n/n9de7ed27f94e",
-      "title": "AIエージェント向け『図解スキル』 7つを同じお題で比べてみた！ 使い分け前提で、それぞれの特徴を解説",
-      "processedAt": "2026-11-04T02:10:01.335Z"
-    },
-    {
-      "url": "https://note.com/kawaidesign/n/nd996c86fef82",
-      "title": "【実例・プロンプト付き】AIでLPをつくる全工程〜目的設定からデザイン・公開まで〜",
-      "processedAt": "2026-11-04T02:10:01.335Z"
-    },
-    {
-      "url": "https://note.com/tasty_dunlin998/n/n5353fab903c6",
-      "title": "停止したはずなのに、書き込まれる――AIハーネスの3つの反例",
-      "processedAt": "2026-11-04T02:10:01.335Z"
-    },
-    {
-      "url": "https://note.com/on_consul/n/ncd1afa9b6b7a",
-      "title": "🎧超リアル音声AI「Gemini TTS」で、自分専用読み上げアプリをiPhone×ChatGPTで作った話",
-      "processedAt": "2026-11-04T02:10:01.335Z"
-    },
-    {
-      "url": "https://hkob.hatenablog.com/entry/2026/11/04/050000",
-      "title": " TitleProperty 値操作の API Reference 照合 & API Reference 同期説明の個別化 第7回 : hkob の雑記録 (666)",
-      "processedAt": "2026-11-04T02:10:01.335Z"
     }
   ]
 }
