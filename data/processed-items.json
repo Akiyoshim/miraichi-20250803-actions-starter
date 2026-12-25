@@ -1,6 +1,66 @@
 {
   "items": [
     {
+      "url": "https://note.com/kawaidesign/n/n811a5736ed59",
+      "title": "【第5弾】 noteサムネイルプロンプト事例集",
+      "processedAt": "2026-12-25T02:28:44.678Z"
+    },
+    {
+      "url": "https://note.com/kawaidesign/n/n94b66f095edd",
+      "title": "【テンプレ付き】「もっと信頼感を出して」をどう直す？〜曖昧なデザイン修正をAIで具体化する方法〜",
+      "processedAt": "2026-12-25T02:28:44.678Z"
+    },
+    {
+      "url": "https://note.com/keivivo/n/n16f58b45dd06",
+      "title": "サッカーと育ちの世界便り Vol.05｜大人の「当たり前」を問い直す",
+      "processedAt": "2026-12-25T02:28:44.678Z"
+    },
+    {
+      "url": "https://note.com/takapon/n/n097dedc211c8",
+      "title": "クソリプあふれるなかで起きていた意外なこと",
+      "processedAt": "2026-12-25T02:28:44.678Z"
+    },
+    {
+      "url": "https://note.com/masa_wunder/n/nd92d1ee9f85a",
+      "title": "Claude Code開発者Boris氏の「今の使い方」12項目登場したので、徹底解説",
+      "processedAt": "2026-12-25T02:28:44.678Z"
+    },
+    {
+      "url": "https://note.com/kawaidesign/n/ne3855d0e6b7c",
+      "title": "【無料ツール】ChatGPTやClaudeが作った表と文章を、読みやすい資料に変える方法",
+      "processedAt": "2026-12-25T02:28:44.678Z"
+    },
+    {
+      "url": "https://note.com/kawaidesign/n/n78d4fe4734b2",
+      "title": "【🔰初心者向け】MetaのMuseって何？〜できること・使い方・料金をゼロから解説〜",
+      "processedAt": "2026-12-25T02:28:44.678Z"
+    },
+    {
+      "url": "https://note.com/kawaidesign/n/nf1bddc2b7c9a",
+      "title": "【実務テンプレート】AI駆動型デザインフローのつくり方〜5工程の担当と完成条件を決める〜",
+      "processedAt": "2026-12-25T02:28:44.678Z"
+    },
+    {
+      "url": "https://note.com/kawaidesign/n/n19b360545d16",
+      "title": "デザイナーの年収は540万円〜「デザイン白書2026」で読む、働き方の現在地〜",
+      "processedAt": "2026-12-25T02:28:44.678Z"
+    },
+    {
+      "url": "https://note.com/kawaidesign/n/n82e365e1354f",
+      "title": "GPT-Adaのアニメはどこまで直せる？〜恐竜の角から指先の音まで〜",
+      "processedAt": "2026-12-25T02:28:44.678Z"
+    },
+    {
+      "url": "https://note.com/tasty_dunlin998/n/nd045663326b0",
+      "title": "完成品ではなく、直せる世界を渡す",
+      "processedAt": "2026-12-25T02:28:44.678Z"
+    },
+    {
+      "url": "https://hkob.hatenablog.com/entry/2026/12/25/050000",
+      "title": " ローカルLLMの使い道 : hkob の雑記録 (717)",
+      "processedAt": "2026-12-25T02:28:44.678Z"
+    },
+    {
       "url": "https://note.com/masa_wunder/n/n07718e74bd14",
       "title": "【徹底解説】この1か月のAIニュース7選！モデル競争も激化！SkyDiveにLLM-Wikiにハーネス不要論と大盛り上がりなので解説y",
       "processedAt": "2026-12-24T02:26:03.230Z"
@@ -2439,66 +2499,6 @@
       "url": "https://note.com/imp0820/n/nb897f799bad4",
       "title": "個人アプリ開発で学んだセキュリティとデータベースの構築方法",
       "processedAt": "2026-11-10T04:06:55.113Z"
-    },
-    {
-      "url": "https://hkob.hatenablog.com/entry/2026/11/10/050000",
-      "title": " Siri AI によるカレンダータスクの登録 : hkob の雑記録 (672)",
-      "processedAt": "2026-11-10T04:06:55.113Z"
-    },
-    {
-      "url": "https://note.com/keivivo/n/nb60f888967cf",
-      "title": "なぜ低学年のチームには、一番経験の浅いコーチが置かれるのか",
-      "processedAt": "2026-11-10T04:06:55.113Z"
-    },
-    {
-      "url": "https://note.com/devuelveme/n/n89d8f46763ea",
-      "title": "#22 6/8番に前を向かせない時",
-      "processedAt": "2026-11-10T04:06:55.113Z"
-    },
-    {
-      "url": "https://note.com/takapon/n/n1a5c3198162d",
-      "title": "ハックされたテレビの裏で流れる「誰も見ていない広告」の正体",
-      "processedAt": "2026-11-09T01:39:02.996Z"
-    },
-    {
-      "url": "https://note.com/masa_wunder/n/nb9024c471a7a",
-      "title": "【細部に神宿る】AIの出力を最高のものにするための5つの人間介入ツールを全体像から徹底解説する勉強会【CLAUDEmdなど おまけ付き】",
-      "processedAt": "2026-11-09T01:39:02.996Z"
-    },
-    {
-      "url": "https://note.com/masa_wunder/n/n7cb38a36492f",
-      "title": "Anthropic の公式から記憶4層の解説が登場！Dreamingの概念やWikiなどが公式から言及されました",
-      "processedAt": "2026-11-09T01:39:02.996Z"
-    },
-    {
-      "url": "https://note.com/tasty_dunlin998/n/nf71d01f954c1",
-      "title": "PageIndexの98.7%をどう読むか",
-      "processedAt": "2026-11-09T01:39:02.996Z"
-    },
-    {
-      "url": "https://note.com/sunwood_ai_labs/n/n56f8525060d7",
-      "title": "800円チャージで1万円分を錬金！？Google AI Proの「眠っていた特典クレジット」をアンロックして最新「Gemini 4 Argon」をノーリスクで動かす全手順",
-      "processedAt": "2026-11-09T01:39:02.996Z"
-    },
-    {
-      "url": "https://note.com/sunwood_ai_labs/n/n79b7a98dab00",
-      "title": "【続編】ChatGPT Images 2.6で動く三毛ネコ自作カーソルに「新規6種＋口元修正」を追加！v2からの進化まとめ【ChatGPT × Antigravity】",
-      "processedAt": "2026-11-09T01:39:02.996Z"
-    },
-    {
-      "url": "https://note.com/cozy_auklet6005/n/nb729490a7cb3",
-      "title": "Antigravity隠しスイッチ114個！使える54個の全一覧",
-      "processedAt": "2026-11-09T01:39:02.996Z"
-    },
-    {
-      "url": "https://hkob.hatenablog.com/entry/2026/11/09/050000",
-      "title": " NotionRubyMapping の API Reference 同期説明の個別化 第10回: PeopleProperty : hkob の雑記録 (671)",
-      "processedAt": "2026-11-09T01:39:02.996Z"
-    },
-    {
-      "url": "https://note.com/keivivo/n/naa31b25cfe93",
-      "title": "「自分が勝ちたい」が、先に出たことはない——異色の指導者、吉永一明の指導の原点【前編】",
-      "processedAt": "2026-11-09T01:39:02.996Z"
     }
   ]
 }
